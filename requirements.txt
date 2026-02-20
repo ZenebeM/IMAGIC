@@ -1,0 +1,206 @@
+# =================================================================================
+# IMAGIC: Interpretable multimodal AI Fusion Framework
+# 
+# Paper: "Interpretable multimodal AI for gastrointestinal cancer diagnosis with incomplete imaging"
+# =================================================================================
+
+# ---------------------------------------------------------------------------------
+# 1. CORE DEPENDENCIES (Essential for reproducibility)
+# ---------------------------------------------------------------------------------
+
+# PyTorch ecosystem (aligned with paper: PyTorch 2.1.0)
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+
+# Neural network architectures (as per paper specifications)
+timm==0.9.7  # For Swin Transformer, EfficientNet
+
+# ---------------------------------------------------------------------------------
+# 2. SCIENTIFIC COMPUTING & DATA PROCESSING
+# ---------------------------------------------------------------------------------
+
+# Numerical computing
+numpy==1.24.3
+scipy==1.11.3
+pandas==2.1.3
+
+# Machine learning utilities
+scikit-learn==1.3.2
+joblib==1.3.2
+
+# Image processing
+Pillow==10.1.0
+opencv-python==4.8.1.78
+
+# ---------------------------------------------------------------------------------
+# 3. MEDICAL IMAGING SPECIFIC (Critical for medical AI research)
+# ---------------------------------------------------------------------------------
+
+# Medical AI toolkit
+monai==1.3.0  # Medical Open Network for AI
+
+# Medical image formats
+pydicom==2.4.4  # DICOM file handling
+SimpleITK==2.2.1  # Advanced medical image processing
+nibabel==5.1.0  # Neuroimaging formats
+
+# ---------------------------------------------------------------------------------
+# 4. EVALUATION & STATISTICAL ANALYSIS
+# ---------------------------------------------------------------------------------
+
+# Statistical analysis
+statsmodels==0.14.0
+scikit-posthocs==0.8.0  # Post-hoc statistical tests
+pingouin==0.5.3  # Statistical analysis in Python
+
+# Model evaluation
+scikit-learn==1.3.2  # Already listed, but emphasized for metrics
+
+# ---------------------------------------------------------------------------------
+# 5. INTERPRETABILITY & EXPLAINABLE AI (XAI)
+# ---------------------------------------------------------------------------------
+
+# Model interpretability (critical for clinical AI)
+captum==0.7.0  # PyTorch model interpretability
+shap==0.44.0  # SHapley Additive exPlanations
+lime==0.2.0.1  # Local Interpretable Model-agnostic Explanations
+
+# ---------------------------------------------------------------------------------
+# 6. VISUALIZATION (Publication-quality figures)
+# ---------------------------------------------------------------------------------
+
+# Primary plotting
+matplotlib==3.7.3
+seaborn==0.13.0
+
+# Advanced visualization
+plotly==5.17.0  # Interactive plots
+scienceplots==2.1.0  # Matplotlib styles for scientific papers
+
+# ---------------------------------------------------------------------------------
+# 7. EXPERIMENT TRACKING & REPRODUCIBILITY
+# ---------------------------------------------------------------------------------
+
+# Experiment tracking
+wandb==0.15.12  # Weights & Biases
+mlflow==2.6.0  # ML experiment tracking
+
+# Configuration management
+hydra-core==1.3.2
+omegaconf==2.3.0
+pyyaml==6.0.1
+
+# ---------------------------------------------------------------------------------
+# 8. UTILITIES & I/O
+# ---------------------------------------------------------------------------------
+
+# Progress bars
+tqdm==4.66.1
+
+# Data serialization
+h5py==3.10.0
+json5==0.9.14
+
+# File management
+pathlib==1.0.1
+
+# ---------------------------------------------------------------------------------
+# 9. OPTIMIZATION & HYPERPARAMETER TUNING
+# ---------------------------------------------------------------------------------
+
+# Hyperparameter optimization
+optuna==3.4.0
+ray[tune]==2.7.1
+
+# Efficient tensor operations
+einops==0.7.0
+
+# ---------------------------------------------------------------------------------
+# 10. TESTING & CODE QUALITY (For reproducible research)
+# ---------------------------------------------------------------------------------
+
+# Testing framework
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Code formatting & linting
+black==23.11.0
+flake8==6.1.0
+isort==5.12.0
+
+# Type checking
+mypy==1.7.0
+
+# Documentation
+sphinx==7.2.6
+sphinx-rtd-theme==1.3.0
+numpydoc==1.6.0
+
+# ---------------------------------------------------------------------------------
+# 11. MULTIMODAL & TRANSFORMER SPECIFIC
+# ---------------------------------------------------------------------------------
+
+# Transformer architectures
+transformers==4.35.0  # HuggingFace Transformers
+
+# For text modality (if extended)
+sentence-transformers==2.2.2
+
+# ---------------------------------------------------------------------------------
+# 12. GPU UTILITIES
+# ---------------------------------------------------------------------------------
+
+# GPU monitoring
+nvidia-ml-py==12.535.133  # For GPU memory tracking
+
+# ---------------------------------------------------------------------------------
+# 13. WEB INTERFACE FOR DEPLOYMENT
+# ---------------------------------------------------------------------------------
+
+# API framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+
+# Web interface
+streamlit==1.28.1
+
+# ---------------------------------------------------------------------------------
+# 14. SECURITY & PRIVACY (Important for medical data)
+# ---------------------------------------------------------------------------------
+
+# Data encryption
+cryptography==41.0.7
+
+# Environment variables
+python-dotenv==1.0.0
+
+# ---------------------------------------------------------------------------------
+# 15. JUPYTER FOR INTERACTIVE DEVELOPMENT
+# ---------------------------------------------------------------------------------
+
+jupyter==1.0.0
+jupyterlab==4.0.7
+ipywidgets==8.1.1
+
+# ---------------------------------------------------------------------------------
+# 16. SYSTEM UTILITIES
+# ---------------------------------------------------------------------------------
+
+psutil==5.9.6  # System monitoring
+GPUtil==1.4.0  # GPU utilization
+
+# ---------------------------------------------------------------------------------
+# PYTHON VERSION CONSTRAINT
+# ---------------------------------------------------------------------------------
+# Requires Python 3.9-3.11 (as per PyTorch 2.1 compatibility)
+# Note: Paper uses Python 3.10.15
+#
+# =================================================================================
+# INSTALLATION INSTRUCTIONS:
+# 1. Create virtual environment: python -m venv dimenet_env
+# 2. Activate: source imagic_env/bin/activate (Linux/Mac) or imagic_env\Scripts\activate (Windows)
+# 3. Install: pip install -r requirements.txt
+# 4. For GPU support: Install appropriate PyTorch CUDA version from pytorch.org
+# =================================================================================

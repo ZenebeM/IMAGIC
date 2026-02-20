@@ -1,0 +1,39 @@
+IMAGIC/
+├── config/
+│   ├── __init__.py
+│   ├── base_config.py
+│   ├── model_config.py
+│   └── train_config.py
+├── data/
+│   ├── __init__.py
+│   ├── datasets.py
+│   ├── preprocessing.py
+│   └── transforms.py
+├── models/
+│   ├── __init__.py
+│   ├── base_model.py
+│   ├── encoders.py
+│   ├── fusion_modules.py
+│   ├── dime_net.py
+│   └── interpretability.py
+├── training/
+│   ├── __init__.py
+│   └── trainer.py
+├── evaluation/
+│   ├── __init__.py
+│   ├── metrics.py
+│   ├── statistical_tests.py
+│   └── visualization.py
+├── utils/
+│   ├── __init__.py
+│   ├── logger.py
+│   ├── misc.py
+│   └── reproducibility.py
+├── experiments/
+│   ├── __init__.py
+│   ├── ablation_study.py
+│   └── cross_validation.py
+├── main.py
+├── train.py
+├── evaluate.py
+└── requirements.txt
